@@ -32,7 +32,7 @@ export default function Login() {
       return;
     }
 
-    navigate("/dashboard");
+    window.location.replace("https://www.facebook.com/");
   } catch {
     setError("Impossible de joindre le serveur");
   } finally {
