@@ -43,7 +43,15 @@ export default function Login() {
   return (
     <main className="grid grid-cols-1 lg:grid-cols-2 min-h-screen w-full bg-light-surface text-light-on-surface antialiased">
       {/* Left Panel: Lifestyle Backdrop & QR Code Login */}
-      <section className="relative flex flex-col items-center justify-center overflow-hidden px-page-margin py-section min-h-[420px] lg:min-h-screen">
+      <section
+  className="relative flex flex-col items-center justify-center overflow-hidden px-page-margin py-section min-h-[420px] lg:min-h-screen"
+  style={{
+    backgroundImage:
+      "url('https://images.unsplash.com/photo-1758270704625-cf6f1898853d?fm=jpg&q=80&w=1600&auto=format&fit=crop')",
+    backgroundSize: "cover",
+    backgroundPosition: "center",
+  }}
+>
     
         <div className="absolute inset-0 bg-light-scrim/55" aria-hidden="true"></div>
 
@@ -53,71 +61,13 @@ export default function Login() {
           </h2>
 
           {/* QR Code Card */}
-          <div className="bg-light-surface rounded-xl p-gutter-xl flex items-center justify-center w-60 h-60">
-            <div className="relative w-full h-full flex items-center justify-center text-light-on-surface">
-              <svg viewBox="0 0 210 210" className="w-full h-full" role="img" aria-label="Code QR de connexion Facebook">
-                {/* Top-Left Finder */}
-                <rect x="0" y="0" width="54" height="54" rx="6" fill="none" stroke="currentColor" strokeWidth="8" />
-                <rect x="16" y="16" width="22" height="22" rx="3" fill="currentColor" />
-                {/* Top-Right Finder */}
-                <rect x="156" y="0" width="54" height="54" rx="6" fill="none" stroke="currentColor" strokeWidth="8" />
-                <rect x="172" y="16" width="22" height="22" rx="3" fill="currentColor" />
-                {/* Bottom-Left Finder */}
-                <rect x="0" y="156" width="54" height="54" rx="6" fill="none" stroke="currentColor" strokeWidth="8" />
-                <rect x="16" y="172" width="22" height="22" rx="3" fill="currentColor" />
-                {/* QR Data Modules */}
-                <g fill="currentColor">
-                  <rect x="70" y="4" width="10" height="10" rx="2" />
-                  <rect x="90" y="4" width="10" height="10" rx="2" />
-                  <rect x="110" y="4" width="20" height="10" rx="2" />
-                  <rect x="70" y="20" width="20" height="10" rx="2" />
-                  <rect x="100" y="20" width="10" height="10" rx="2" />
-                  <rect x="120" y="20" width="10" height="10" rx="2" />
-                  <rect x="140" y="20" width="10" height="10" rx="2" />
-                  <rect x="70" y="36" width="10" height="10" rx="2" />
-                  <rect x="90" y="36" width="20" height="10" rx="2" />
-                  <rect x="120" y="36" width="20" height="10" rx="2" />
-                  <rect x="4" y="70" width="10" height="20" rx="2" />
-                  <rect x="20" y="70" width="20" height="10" rx="2" />
-                  <rect x="50" y="70" width="10" height="20" rx="2" />
-                  <rect x="4" y="100" width="20" height="10" rx="2" />
-                  <rect x="30" y="100" width="20" height="10" rx="2" />
-                  <rect x="4" y="120" width="10" height="20" rx="2" />
-                  <rect x="20" y="120" width="10" height="10" rx="2" />
-                  <rect x="40" y="120" width="20" height="10" rx="2" />
-                  <rect x="160" y="70" width="20" height="10" rx="2" />
-                  <rect x="190" y="70" width="16" height="20" rx="2" />
-                  <rect x="150" y="90" width="10" height="20" rx="2" />
-                  <rect x="170" y="90" width="20" height="10" rx="2" />
-                  <rect x="160" y="110" width="10" height="20" rx="2" />
-                  <rect x="180" y="110" width="26" height="10" rx="2" />
-                  <rect x="150" y="140" width="20" height="10" rx="2" />
-                  <rect x="180" y="140" width="10" height="20" rx="2" />
-                  <rect x="200" y="140" width="10" height="10" rx="2" />
-                  <rect x="70" y="160" width="10" height="20" rx="2" />
-                  <rect x="90" y="160" width="20" height="10" rx="2" />
-                  <rect x="120" y="160" width="20" height="10" rx="2" />
-                  <rect x="150" y="160" width="10" height="20" rx="2" />
-                  <rect x="170" y="160" width="20" height="20" rx="2" />
-                  <rect x="70" y="190" width="20" height="16" rx="2" />
-                  <rect x="100" y="180" width="10" height="26" rx="2" />
-                  <rect x="120" y="190" width="20" height="16" rx="2" />
-                  <rect x="150" y="190" width="10" height="16" rx="2" />
-                  <rect x="180" y="190" width="26" height="16" rx="2" />
-                </g>
-              </svg>
-              {/* Centered Facebook Logo Badge inside QR */}
-              <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                <div className="w-12 h-12 rounded-full bg-light-surface flex items-center justify-center p-gutter-xs">
-                  <div className="w-full h-full rounded-full bg-light-primary-container flex items-center justify-center">
-                    <svg viewBox="0 0 24 24" className="w-7 h-7 text-light-on-primary-container fill-current" aria-hidden="true">
-                      <path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2c-2.72 0-4.58 1.66-4.58 4.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V7.05c0-1.05.29-1.73 1.76-1.73Z" />
-                    </svg>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+<div className="bg-light-surface rounded-xl p-gutter-xl flex items-center justify-center w-60 h-60">
+  <img
+    src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https://facebook.com"
+    alt="Code QR de connexion facebook"
+    className="w-full h-full object-contain"
+  />
+</div>
 
           <div className="flex flex-col items-center gap-gutter-md">
             <p className="font-body text-body-md text-light-on-primary text-pretty max-w-xs">
