@@ -1,0 +1,67 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ["./index.html", "./src/**/*.{js,jsx}"],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "facebook-blue": "#0866FF",
+        "light-primary": "#0050CD",
+        "light-on-primary": "#FFFFFF",
+        "light-primary-container": "#0866FF",
+        "light-on-primary-container": "#F9F7FF",
+        "light-error-container": "#FFDAD6",
+        "light-on-error-container": "#93000A",
+        "light-surface": "#FFFFFF",
+        "light-surface-container-low": "#F2F3FF",
+        "light-on-surface": "#191B24",
+        "light-on-surface-variant": "#424656",
+        "light-outline-variant": "#C2C6D8",
+        "light-scrim": "#000000",
+      },
+      borderRadius: {
+        sm: "4px",
+        DEFAULT: "8px",
+        md: "12px",
+        lg: "16px",
+        xl: "24px",
+        full: "9999px",
+      },
+      spacing: {
+        "gutter-xs": "4px",
+        "gutter-sm": "8px",
+        "gutter-md": "12px",
+        "gutter-lg": "16px",
+        "gutter-xl": "24px",
+        section: "32px",
+        "page-margin": "40px",
+      },
+      fontFamily: {
+        display: ['"Alata"', "sans-serif"],
+        headline: ['"Alata"', "sans-serif"],
+        title: ['"Instrument Sans"', "sans-serif"],
+        body: ['"Instrument Sans"', "sans-serif"],
+        label: ['"Instrument Sans"', "sans-serif"],
+        mono: ['"Spline Sans Mono"', "monospace"],
+      },
+      fontSize: {
+        "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.2px", fontWeight: "600" }],
+        "headline-md": ["20px", { lineHeight: "28px", letterSpacing: "0px", fontWeight: "600" }],
+        "title-md": ["17px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "600" }],
+        "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "400" }],
+        "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0px", fontWeight: "400" }],
+        "label-lg": ["15px", { lineHeight: "20px", letterSpacing: "0px", fontWeight: "600" }],
+        "mono-lg": ["26px", { lineHeight: "34px", letterSpacing: "1px", fontWeight: "700" }],
+      },
+      transitionDuration: {
+        "state-change": "150ms",
+        "surface-enter": "250ms",
+      },
+      transitionTimingFunction: {
+        "state-change": "ease-out",
+        "surface-enter": "cubic-bezier(0.2, 0, 0, 1)",
+      },
+    },
+  },
+  plugins: [],
+};
